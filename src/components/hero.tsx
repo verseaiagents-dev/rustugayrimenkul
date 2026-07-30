@@ -36,7 +36,6 @@ export function Hero() {
         fill
         priority
         sizes="100vw"
-        quality={88}
         className="-z-20 scale-105 object-cover"
       />
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-950/85 via-navy-950/45 to-navy-950/95" />

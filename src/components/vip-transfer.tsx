@@ -13,7 +13,6 @@ export function VipTransfer() {
         alt="Sapanca Gölü kıyısı, gün batımı"
         fill
         sizes="100vw"
-        quality={70}
         className="-z-20 object-cover opacity-25"
       />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950 via-navy-950/90 to-navy-950/55" />

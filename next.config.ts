@@ -8,7 +8,6 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'images.unsplash.com' },
     ],
     formats: ['image/avif', 'image/webp'],
-    qualities: [70, 75, 88],
   },
 };
 
