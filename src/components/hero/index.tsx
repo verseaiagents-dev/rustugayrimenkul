@@ -1,6 +1,6 @@
-import Image from 'next/image';
-import { brand, heroImage, stats } from '@/data/site';
-import { PinIcon, SearchIcon } from './icons';
+import { heroImage, stats } from '@/data/site';
+import { PinIcon, SearchIcon } from '../icons';
+import { resolveHeroBackground } from './backgrounds/registry';
 
 const statuses = ['Satılık', 'Kiralık'];
 const kinds = ['Villa', 'Arsa', 'Konut', 'Bungalov', 'İşyeri', 'Daire'];
@@ -28,18 +28,14 @@ function Field({ label, options }: { label: string; options: string[] }) {
 }
 
 export function Hero() {
+  const { Component: Background } = resolveHeroBackground();
+
   return (
     <section id="ust" className="relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden">
-      <Image
+      <Background
         src={heroImage}
         alt="Kırkpınar Bağdat Caddesi üzerinde havuzlu müstakil villa, Sapanca"
-        fill
-        priority
-        sizes="100vw"
-        className="-z-20 scale-105 object-cover"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-950/85 via-navy-950/45 to-navy-950/95" />
-      <div className="absolute inset-0 -z-10 bg-[radial-gradient(120%_80%_at_50%_0%,transparent_35%,rgba(0,27,48,0.75)_100%)]" />
 
       <div className="container-page relative pt-32 pb-14">
         <div className="max-w-3xl">
