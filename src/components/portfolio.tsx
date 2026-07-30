@@ -23,10 +23,10 @@ export function Portfolio() {
         <Reveal className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <p className="eyebrow mb-4 text-cyan-600">Seçili Portföy</p>
-            <h2 className="text-[clamp(2rem,4vw,3.25rem)] font-bold text-ink">
-              Kırkpınar ve Sapanca’da <span className="text-navy-800">özenle seçilmiş</span> gayrimenkuller
+            <h2 className="text-[clamp(2rem,4vw,3.25rem)] font-bold text-navy-800">
+              Kırkpınar ve Sapanca’da <span className="">özenle seçilmiş</span> gayrimenkuller
             </h2>
-            <p className="mt-5 text-lg text-slate-ink/75">
+            <p className="mt-5 text-lg text-navy-400">
               Her ilan bizzat yerinde incelenir; imar durumu, tapu ve ruhsat kontrolü satış öncesinde tamamlanır.
             </p>
           </div>

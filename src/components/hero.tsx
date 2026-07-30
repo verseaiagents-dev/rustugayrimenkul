@@ -46,18 +46,16 @@ export function Hero() {
         <div className="max-w-3xl">
           <p className="eyebrow mb-6 flex items-center gap-2.5 text-cyan-400">
             <PinIcon className="h-4 w-4" />
-            Sapanca · Kırkpınar · Sakarya
+            Sapanca · Sakarya
           </p>
 
-          <h1 className="text-[clamp(2.4rem,6.2vw,4.5rem)] font-bold text-white">
-            Göl manzaralı yaşamın
+          <h1 className="text-[clamp(2.4rem,6.2vw,4.5rem)] font-bold  text-white">
+            Göl manzaralı yaşamın doğru adresi
             <br />
-            <span className="text-cyan-400">doğru adresi.</span>
+        
           </h1>
 
-          <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/75">
-            {brand.intro}
-          </p>
+          <div className="h-20"></div>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
             <a
